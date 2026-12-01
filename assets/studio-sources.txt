@@ -30,3 +30,6 @@ Source: https://www.pexels.com/video/frankfurt-hessen-germany-27604516/
 Official download: https://www.pexels.com/download/video/27604516/?fps=59.94&h=1080&w=1920
 License: https://www.pexels.com/license/ (free commercial website use), checked 2026-11-30.
 Local files: vyra-skyline-flight.mp4 and vyra-skyline-flight-poster.jpg. First 20 seconds of real 59.94fps drone footage slowed to half speed for a 40-second forward camera flight, encoded at 29.97fps, 1600x900 H.264, no audio, faststart, maxrate 1.8Mbps. No generated frames or reverse playback. Previous hero assets retained as unused history.
+
+2026-12-01: Statement-section software workspace photo by Bernd Dittrich / Unsplash, jG-jFEyKnqY. https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-desk-jG-jFEyKnqY ; free Unsplash License, https://unsplash.com/license . Download: https://images.unsplash.com/photo-1649451844897-8699a1d6d96d?auto=format&fit=crop&fm=jpg&q=85&w=1600 . Local: vyra-software-workspace.jpg, stock photo, not VYRA premises.
+Hero playback adjusted to 0.8x on 2026-12-01 (about 50 seconds per loop); existing file and pause/motion/data-saving behavior retained.

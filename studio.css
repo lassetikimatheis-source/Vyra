@@ -2052,3 +2052,15 @@ body:has(.rhythm-preview-dialog[open]) {overflow:hidden;}
  .scroll-phase-copy {font-size:.95rem;}
 }
 @media(prefers-reduced-motion:reduce) {.scroll-phase {transition:none;}.scroll-wave-fill {stroke-dashoffset:0!important;}}
+
+/* Editorial software-workspace image beside the studio statement. */
+.studio-statement-photo { padding-block:100px; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.1fr); align-items:center; gap:48px 64px; }
+.studio-statement-photo .statement-photo { margin:0; overflow:hidden; border-radius:14px; background:#08090d; }
+.studio-statement-photo .statement-photo img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; object-position:55% center; }
+.studio-statement-photo > p { font-size:clamp(2rem,3.8vw,4.4rem); margin:0; }
+.studio-statement-photo > div { grid-column:1/-1; }
+@media (max-width:760px) {
+ .studio-statement-photo { grid-template-columns:1fr; gap:30px; }
+ .studio-statement-photo .statement-photo img { aspect-ratio:4/3; object-position:center; }
+ .studio-statement-photo > p { font-size:clamp(2rem,6.8vw,3rem); }
+}

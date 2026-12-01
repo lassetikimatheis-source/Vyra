@@ -94,3 +94,6 @@ Die vier Phasen stehen auf dem Desktop versetzt abwechselnd rechts und links. Ei
 
 
 Aktueller Hero (30.11.2026): echte Skyline-Kamerafahrt durch Frankfurt von A.S. Kacar / Pexels, https://www.pexels.com/video/frankfurt-hessen-germany-27604516/ (Pexels-Lizenz). `vyra-skyline-flight.mp4` zeigt die ersten 20 Sekunden der 59,94-fps-Aufnahme mit halber Geschwindigkeit: rund 40 Sekunden Vorwärtsfahrt bei 29,97 fps und 1600×900. Keine Rückwärts-Schleife, keine generierten Zwischenbilder. Lokales Hosting, Pause und Motion-/Datenspar-Einstellungen bleiben erhalten. Passendes Standbild: `vyra-skyline-flight-poster.jpg`. Frühere Videoangaben beschreiben ungenutzte Vorgängerversionen.
+
+
+01.12.2026: Skyline-Video spielt mit 0,8-facher Geschwindigkeit (rund 50 Sekunden je Durchlauf). Der Statement-Abschnitt erhält ein lokal gehostetes Arbeitsplatzfoto von Bernd Dittrich / Unsplash (jG-jFEyKnqY) mit Code-Editor auf einem Laptop; zweispaltig auf Desktop, gestapelt auf Mobilgeräten. Quellen und Lizenz im Impressum und in assets/studio-sources.txt.

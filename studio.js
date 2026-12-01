@@ -177,6 +177,8 @@
     const startVideo = () => {
       if (!video.getAttribute('src')) { video.preload = 'auto'; video.src = video.dataset.src; video.load(); }
       video.muted = true;
+      video.defaultPlaybackRate = 0.8;
+      video.playbackRate = 0.8;
       if (!video.paused) return;
       video.play().then(syncVideoButton).catch(syncVideoButton);
     };
