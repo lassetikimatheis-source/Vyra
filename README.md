@@ -97,3 +97,5 @@ Aktueller Hero (30.11.2026): echte Skyline-Kamerafahrt durch Frankfurt von A.S. 
 
 
 01.12.2026: Skyline-Video spielt mit 0,8-facher Geschwindigkeit (rund 50 Sekunden je Durchlauf). Der Statement-Abschnitt erhält ein lokal gehostetes Arbeitsplatzfoto von Bernd Dittrich / Unsplash (jG-jFEyKnqY) mit Code-Editor auf einem Laptop; zweispaltig auf Desktop, gestapelt auf Mobilgeräten. Quellen und Lizenz im Impressum und in assets/studio-sources.txt.
+
+Das Arbeitsplatzfoto liegt vollflächig hinter dem Statement (Desktop und Mobil), mit dunkler Verlaufsüberlagerung und Text im bisherigen Seitenraster.
